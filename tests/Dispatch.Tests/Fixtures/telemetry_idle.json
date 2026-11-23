@@ -1,0 +1,184 @@
+{
+  "serverVersion": 7,
+  "game": {
+    "connected": false,
+    "gameName": null,
+    "time": "0001-01-01T00:00:00",
+    "paused": false,
+    "version": null,
+    "gameProductVersion": null,
+    "telemetryPluginVersion": null,
+    "timeScale": 0,
+    "nextRestStopTime": "0001-01-01T00:00:00"
+  },
+  "truck": {
+    "id": null,
+    "make": null,
+    "model": null,
+    "licensePlate": null,
+    "licensePlateCountryId": null,
+    "licensePlateCountry": null,
+    "speed": 0,
+    "cruiseControlOn": false,
+    "cruiseControlSpeed": 0,
+    "odometer": 0,
+    "gear": 0,
+    "displayedGear": 0,
+    "forwardGears": 0,
+    "reverseGears": 0,
+    "engineRpm": 0,
+    "engineRpmMax": 0,
+    "fuel": 0,
+    "fuelCapacity": 0,
+    "fuelAverageConsumption": 0,
+    "fuelRange": 0,
+    "userSteer": 0,
+    "userThrottle": 0,
+    "userBrake": 0,
+    "userClutch": 0,
+    "gameSteer": 0,
+    "gameThrottle": 0,
+    "gameBrake": 0,
+    "gameClutch": 0,
+    "retarderBrake": 0,
+    "retarderStepCount": 0,
+    "shifterSlot": 0,
+    "shifterType": null,
+    "engineOn": false,
+    "electricOn": false,
+    "wipersOn": false,
+    "parkBrakeOn": false,
+    "motorBrakeOn": false,
+    "airPressure": 0,
+    "airPressureWarningOn": false,
+    "airPressureWarningValue": 0,
+    "airPressureEmergencyOn": false,
+    "airPressureEmergencyValue": 0,
+    "brakeTemperature": 0,
+    "adblue": 0,
+    "adblueCapacity": 0,
+    "oilTemperature": 0,
+    "oilPressure": 0,
+    "oilPressureWarningOn": false,
+    "oilPressureWarningValue": 0,
+    "waterTemperature": 0,
+    "waterTemperatureWarningOn": false,
+    "waterTemperatureWarningValue": 0,
+    "batteryVoltage": 0,
+    "batteryVoltageWarningOn": false,
+    "batteryVoltageWarningValue": 0,
+    "lightsDashboardValue": 0,
+    "lightsDashboardOn": false,
+    "blinkerLeftActive": false,
+    "blinkerRightActive": false,
+    "blinkerLeftOn": false,
+    "blinkerRightOn": false,
+    "lightsParkingOn": false,
+    "lightsBeamLowOn": false,
+    "lightsBeamHighOn": false,
+    "lightsAuxFrontOn": false,
+    "lightsAuxRoofOn": false,
+    "lightsBeaconOn": false,
+    "lightsBrakeOn": false,
+    "lightsReverseOn": false,
+    "placement": {
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "heading": 0,
+      "pitch": 0,
+      "roll": 0
+    },
+    "acceleration": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "head": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "cabin": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "hook": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  },
+  "trailers": [],
+  "job": {
+    "income": 0,
+    "deadlineTime": "0001-01-01T00:00:00",
+    "remainingTime": "0001-01-01T00:00:00",
+    "plannedDistanceKm": 0,
+    "sourceCityId": null,
+    "sourceCity": null,
+    "sourceCompanyId": null,
+    "sourceCompany": null,
+    "destinationCityId": null,
+    "destinationCity": null,
+    "destinationCompanyId": null,
+    "destinationCompany": null,
+    "cargoId": null,
+    "cargo": null,
+    "cargoMass": 0,
+    "unitCount": 0,
+    "jobMarket": null
+  },
+  "navigation": {
+    "estimatedTime": "0001-01-01T00:00:00",
+    "estimatedDistance": 0,
+    "speedLimit": 0
+  },
+  "gameplay": {
+    "onJob": false,
+    "jobFinished": false,
+    "jobCancelled": false,
+    "jobDelivered": false,
+    "fined": false,
+    "tollgate": false,
+    "ferry": false,
+    "train": false,
+    "refuel": false,
+    "refuelPayed": false,
+    "jobDeliveredDetails": {
+      "revenue": 0,
+      "earnedXp": 0,
+      "cargoDamage": 0,
+      "distanceKm": 0,
+      "deliveryTime": 0,
+      "autoParked": false,
+      "autoLoaded": false
+    },
+    "jobCancelledDetails": {
+      "penalty": 0
+    },
+    "finedDetails": {
+      "amount": 0,
+      "offence": "NoValue"
+    },
+    "tollgateDetails": {
+      "payAmount": 0
+    },
+    "ferryDetails": {
+      "payAmount": 0,
+      "sourceName": null,
+      "targetName": null
+    },
+    "trainDetails": {
+      "payAmount": 0,
+      "sourceName": null,
+      "targetName": null
+    },
+    "refuelDetails": {
+      "amount": 0
+    }
+  },
+  "gpsRoute": null,
+  "selectedJob": null
+}
