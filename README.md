@@ -138,6 +138,12 @@ build-portable.ps1     the portable zip: installer\Output\TSDispatch-portable-<v
 build-apk.ps1          the tablet app: installer\Output\TSDispatch-<version>.apk  (needs Gradle 8 and the Android SDK)
 ```
 
+## Support
+
+Questions, problems or ideas? Use the [contact form](https://johnevansau.com/#contact) and I'll reply by email.
+
+These apps are free and stay free. If they've made your hauls better and you'd like to say thanks, you can [buy me a coffee](https://buymeacoffee.com/johnevansau320). More apps and mods: [johnevansau.com](https://johnevansau.com).
+
 ## License
 
 GNU General Public License v3.0, see [LICENSE](LICENSE). ETS2, ATS and the SCS Software names are trademarks of SCS Software; this project is not affiliated with or endorsed by SCS Software. Claude is a product of Anthropic; this project is not affiliated with or endorsed by Anthropic. No game data is included.
